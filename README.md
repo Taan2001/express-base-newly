@@ -49,9 +49,11 @@ npm install
 
 ## Required files
 
+```bash
 .env.development
 .env.test
 .env.production
+```
 
 ## 🔧 Scripts
 
